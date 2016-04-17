@@ -57,6 +57,3 @@ Para individuos con un metabolismo alto (V > 1), puede ocurrir que al hacer T = 
 Ventajas de un metabolismo rápido: Llegas antes que tus competidores.
 Desventajas: Consumes más energía, con lo que necesitas un aporte constante de nutrientes.
 
-
-
-
