@@ -13,4 +13,18 @@ Que tengan la posibilidad de evolucionar, pero que no lo hagan, por estar adapta
 Si se extingue una, se extinguen todas
 
 
-## Ecosistema enel.que ninguna especie sea imprescindible.
+## Ecosistema en el que ninguna especie sea imprescindible.
+
+## Ejemplificar la colaboración entre especies y la co-evolución. Ejemplos: Los insectos y las flores, el pez payaso y la anémona, etc...
+Poner las condiciones para que, por selección natural, aparezca la colaboración y la co-evolución entre especies.
+
+## Polimorfismo intraespecífico.
+El ejemplo más común es el dimorfismo sexual. También están los supraorganismos (termitas, abejas, hormigas...)
+
+## Rivalidad en función de la distancia genética
+¿Hasta qué punto la consanguinidad hace que un individuo no intente perjudicar a otro? Evolutivamente hablando, ¿bajo qué condiciones merece la pena respetar a un pariente? ¿cómo de cercano ha de ser ese pariente para que merezca la pena respetarlo?
+
+## Demostrar que es razonable la escasez de formas transicionales (eslabones perdidos)
+Esto serviría para desmontar uno de los argumentos esgrimidos por los creacionistas: la escasez de formas transicionales.
+Argumentan que la inmensa mayoría de los fósiles encontrados corresponden a formas estables y que las pocas formas transicionales pueden ser debidas a alguna patología o alguna especie diferente con rasgos comunes a dos especies.
+Nosotros demostraremos que las formas transicionales aparecen sobre todo en poblaciones pequeñas y muy delimitadas geográficamente, lo que hace más improbable la formación y hallazgo posterior de fósiles. Simularemos la formación de fósiles eligiendo al azar los organismos que quedarán fosilizados.
