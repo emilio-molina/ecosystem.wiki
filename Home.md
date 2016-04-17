@@ -44,6 +44,7 @@ La especialización (polimorfismo) en el reparto de tareas dentro de una colonia
 Investigaremos las ventajas de permanecer unidos para formar un individuo más grande
 
 ## La estrategia de la k y la de la r
+En Ecología se habla de dos estrategias contrapuestas entre sí que puede adoptar una especie para sobrevivir: La de la K y la de la R. Podemos comprobar cómo en ambientes estables es mejor una y en ambientes cambiantes es mejor la otra.
 
 
 ## Ventajas y desventajas de tener un metabolismo más rápido / más lento que la media.
