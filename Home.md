@@ -60,3 +60,6 @@ Desventajas: Consumes más energía, con lo que necesitas un aporte constante de
 ## Las hembras son las que eligen
 Cuando implementemos la reproducción sexual, diremos que un individuo es hembra cuando sea el que aporta energía y nutrientes a la descendencia, además de sus genes. Y diremos que es macho cuando solo aporta información genética. 
 Cada individuo tendrá su "ideal de belleza" respecto al otro sexo (un listado de características) y un "nivel de tolerancia" cuando el individuo que tiene enfrente no se ajusta perfectamente a su ideal de belleza. Comprobaremos cómo los machos "le tiran a todo" y son mucho menos selectivos que las hembras a la hora de buscar pareja. Y llegarán a esto ellos solos, por selección natural.
+
+## Ventajas de ser indigesto
+Hay bichos y plantas que son indigestos. Emplean recursos en producir sustancias que no les sirven a ellos para nada, salvo para fastidiar a quien se los coma. ¿Y para qué quiere un escarabajo fastidiar a un pájaro una vez el pájaro se lo ha comido? Si, total, el escarabajo ya está muerto. Comprobaremos si los escarabajos pueden evolucionar para resultar indigestos.
