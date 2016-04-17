@@ -17,6 +17,9 @@ Si se extingue una, se extinguen todas
 
 ## Ejemplificar la colaboración entre especies y la co-evolución. Ejemplos: Los insectos y las flores, el pez payaso y la anémona, etc...
 Poner las condiciones para que, por selección natural, aparezca la colaboración y la co-evolución entre especies.
+La colaboración muchas veces es como un comercio, un intercambio. En los líquenes, las algas proporcionan azúcar a los hongos y los hongos proporcionan otros nutrientes, protección, etc...
+También los humanos colaboran con otras especies: https://youtu.be/XYtr1Pniy04
+Esto se puede simular de muchas formas: Una especie puede proporcionar protección y otra nutrientes, o pueden intercambiar sustancias, etc...
 
 ## Polimorfismo intraespecífico.
 El ejemplo más común es el dimorfismo sexual. También están los supraorganismos (termitas, abejas, hormigas...)
