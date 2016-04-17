@@ -35,3 +35,27 @@ Nosotros demostraremos que las formas transicionales aparecen sobre todo en pobl
 ## Ventaja evolutiva de las minorías
 La proporción de zurdos en la especie humana se ha mantenido constante desde su aparición, hace cientos de miles de años. ¿Por qué? Los zurdos tienen una ventaja que deja de ser una ventaja cuando la población de zurdos aumenta: son minoría. Es la razón por la que Rafa Nadal aprendió a jugar con la izquierda a pesar de ser diestro. 
 Cuando la proporción de zurdos supera cierto límite, las desventajas son mayores que las ventajas. Y cuando baja de cierto límite, las ventajas aumentan.
+
+## Pasos hacia el surgimiento de los seres pluricelulares:
+La colaboración entre individuos de una misma especie
+La formación de colonias
+La especialización (polimorfismo) en el reparto de tareas dentro de una colonia
+
+Investigaremos las ventajas de permanecer unidos para formar un individuo más grande
+
+## La estrategia de la k y la de la r
+
+
+## Ventajas y desventajas de tener un metabolismo más rápido / más lento que la media.
+El tiempo biológico lo podemos medir según el número de veces que un organismo ha actuado. No tiene por qué coincidir con el número de ciclos del ecosistema en el bucle de nuestro programa, sino que puede ser así:
+Cada organismo tiene una "velocidad metabólica", llamémosla V (por ejemplo, V = 0.46), y un tiempo metabólico, llamémosle T. En cada ciclo, incrementamos T de la siguiente forma:
+T = T + V
+Si T > 1, entonces el individuo actúa y hacemos T = T - 1
+Mientras T sea menor que 1, el individuo pasa su turno sin actuar.
+Para individuos con un metabolismo alto (V > 1), puede ocurrir que al hacer T = T + V resulte T > 2, en cuyo caso, el organismo actuará más de una vez en su turno.
+Ventajas de un metabolismo rápido: Llegas antes que tus competidores.
+Desventajas: Consumes más energía, con lo que necesitas un aporte constante de nutrientes.
+
+
+
+
