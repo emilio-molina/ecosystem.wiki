@@ -28,3 +28,7 @@ El ejemplo más común es el dimorfismo sexual. También están los supraorganis
 Esto serviría para desmontar uno de los argumentos esgrimidos por los creacionistas: la escasez de formas transicionales.
 Argumentan que la inmensa mayoría de los fósiles encontrados corresponden a formas estables y que las pocas formas transicionales pueden ser debidas a alguna patología o alguna especie diferente con rasgos comunes a dos especies.
 Nosotros demostraremos que las formas transicionales aparecen sobre todo en poblaciones pequeñas y muy delimitadas geográficamente, lo que hace más improbable la formación y hallazgo posterior de fósiles. Simularemos la formación de fósiles eligiendo al azar los organismos que quedarán fosilizados.
+
+## Ventaja evolutiva de las minorías
+La proporción de zurdos en la especie humana se ha mantenido constante desde su aparición, hace cientos de miles de años. ¿Por qué? Los zurdos tienen una ventaja que deja de ser una ventaja cuando la población de zurdos aumenta: son minoría. Es la razón por la que Rafa Nadal aprendió a jugar con la izquierda a pesar de ser diestro. 
+Cuando la proporción de zurdos supera cierto límite, las desventajas son mayores que las ventajas. Y cuando baja de cierto límite, las ventajas aumentan.
