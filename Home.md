@@ -81,3 +81,8 @@ We have many projects at different stages of development, such as:
 * the effect of climatologic variations or catastrophic events in evolution. 
 
 All these projects could have some significance in ecological resource management, epidemiology or in studying the impact of human behaviour on ecosystems. They can also bring some new insights to difficult theoretical questions.
+
+* it is not currently known why so many multi-cellular organisms reproduce sexually rather
+than
+asexually, given the cost and risk of such a mode of procreation.
+* It is also unclear why we observe species – large groups of genetically similar organisms – at all, rather than a continuum of different
