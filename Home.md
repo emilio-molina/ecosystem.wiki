@@ -63,3 +63,17 @@ Cada individuo tendrá su "ideal de belleza" respecto al otro sexo (un listado d
 
 ## Ventajas de ser indigesto
 Hay bichos y plantas que son indigestos. Emplean recursos en producir sustancias que no les sirven a ellos para nada, salvo para fastidiar a quien se los coma. ¿Y para qué quiere un escarabajo fastidiar a un pájaro una vez el pájaro se lo ha comido? Si, total, el escarabajo ya está muerto. Comprobaremos si los escarabajos pueden evolucionar para resultar indigestos.
+
+# Sacado del paper "New approach for evolutionary biology" de Robin Gras
+
+What are the wider implications of your ecological modelling techniques? How will it influence both theory and practice?
+We have many projects at different stages of development, such as: 
+
+* the study of the diffusion of diseases and of chemical contaminants in an ecosystem; 
+* the effects of an invasive species; 
+* the effects of predators on prey population dynamic; 
+* the emergence and interest of learning capacities for individuals; 
+* the usage of energetic resources of individuals in different stress conditions; 
+* the effect of climatologic variations or catastrophic events in evolution. 
+
+All these projects could have some significance in ecological resource management, epidemiology or in studying the impact of human behaviour on ecosystems. They can also bring some new insights to difficult theoretical questions.
