@@ -86,3 +86,8 @@ All these projects could have some significance in ecological resource managemen
 than
 asexually, given the cost and risk of such a mode of procreation.
 * It is also unclear why we observe species – large groups of genetically similar organisms – at all, rather than a continuum of different
+
+There are also unanswered questions surrounding the interplay between habitat and evolution, such as: 
+* whether it is possible for a species to evolve from another while living in the same environment, a phenomenon known as sympatric speciation. 
+* Further, evolutionary biologists are yet to work out why females in some species opt for conspicuous males as sexual partners, given that it can often be dangerous for the male partners to maintain traits which set them apart from other males.
+* In addition, these technologies can be used to discover rules which dictate species extinction, making predictions relating to extinction possible on the basis of environmental information, helping researchers to understand the required conditions for an invasive species to colonise a particular ecosystem.
