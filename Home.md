@@ -66,7 +66,11 @@ Hay bichos y plantas que son indigestos. Emplean recursos en producir sustancias
 
 # Sacado del paper "New approach for evolutionary biology" de Robin Gras
 
+Gras, R. (2013). New approach to evolutionary biology. International Innovation, 113–115.
+
+
 What are the wider implications of your ecological modelling techniques? How will it influence both theory and practice?
+
 We have many projects at different stages of development, such as: 
 
 * the study of the diffusion of diseases and of chemical contaminants in an ecosystem; 
