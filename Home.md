@@ -23,6 +23,8 @@ Esto se puede simular de muchas formas: Una especie puede proporcionar protecci�
 
 ## Polimorfismo intraespecífico.
 El ejemplo más común es el dimorfismo sexual. También están los supraorganismos (termitas, abejas, hormigas...)
+Uno de los experimentos que podemos hacer para demostrar que el polimorfismo es una ventaja es el siguiente:
+En un ecosistema en el que el coste energético de desplazarse sea elevado, 
 
 ## Rivalidad en función de la distancia genética
 ¿Hasta qué punto la consanguinidad hace que un individuo no intente perjudicar a otro? Evolutivamente hablando, ¿bajo qué condiciones merece la pena respetar a un pariente? ¿cómo de cercano ha de ser ese pariente para que merezca la pena respetarlo?
