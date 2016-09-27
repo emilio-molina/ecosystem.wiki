@@ -14,6 +14,7 @@ Si se extingue una, se extinguen todas
 
 
 ## Ecosistema en el que ninguna especie sea imprescindible.
+Que el ecosistema sea estable (que no se extinga por sí misma ninguna especie) y que siga siendo estable si desaparece cualquiera de las especies.
 
 ## Ejemplificar la colaboración entre especies y la co-evolución. Ejemplos: Los insectos y las flores, el pez payaso y la anémona, etc...
 Poner las condiciones para que, por selección natural, aparezca la colaboración y la co-evolución entre especies.
