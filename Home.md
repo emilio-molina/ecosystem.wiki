@@ -11,7 +11,7 @@ Las posibles causas son:
     2. Son zonas que han estado libres de hielo durante mucho más tiempo que el resto de regiones, de manera que las especies han tenido más tiempo para evolucionar, especializarse y diversificarse.
     3. El clima más estable permite que los organismos se reproduzcan durante todo el año, de manera que en un mismo periodo de tiempo trascurren más generaciones y, por lo tanto, la evolución va más rápida.
     4. Hay más abundancia de recursos, de manera que especies de otras zonas tienden a migrar a estas zonas, aumentando la biodiversidad
-Ver: 
+    Ver: 
     https://www.youtube.com/watch?v=YLt0-yoOKvw
     https://www.youtube.com/watch?v=mWVATekt4ZA     (aquí dice que NO HAY MÁS ABUNDANCIA DE RECURSOS, sino al revés)
     https://revistaecosistemasblog.net/2014/05/20/como-explicar-la-riqueza-de-especies-en-los-tropicos-y-sus-excepciones/
