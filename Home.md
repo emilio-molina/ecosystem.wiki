@@ -15,3 +15,7 @@ Las posibles causas son:
     1. https://www.youtube.com/watch?v=YLt0-yoOKvw
     2. https://www.youtube.com/watch?v=mWVATekt4ZA     (aquí dice que NO HAY MÁS ABUNDANCIA DE RECURSOS, sino al revés)
     3. https://revistaecosistemasblog.net/2014/05/20/como-explicar-la-riqueza-de-especies-en-los-tropicos-y-sus-excepciones/
+
+
+[Experimento 3: Creación de patrones]
+https://www.youtube.com/watch?v=alH3yc6tX98#t=205.899039
