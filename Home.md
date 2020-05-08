@@ -1,6 +1,10 @@
 * [Brainstorming](https://github.com/EliosMolina/ecosystem/wiki/Brainstorming)
 * [Documentación](https://github.com/EliosMolina/ecosystem/wiki/Organizando-documentaci%C3%B3n)
 
+Para convertir de una serie de imágenes .tga a video hacemos esto desde la terminal:
+ffmpeg  -y -i bk_%08d.tga -r 20 -f mp4 -q:v 0 -vcodec mpeg4 -r 20 myVideo.mp4
+
+
 # Experimentos
 * [Experimento 1: Crear ecosistema estable con organismos muy simples](https://github.com/EliosMolina/ecosystem/wiki/Experimento-1:-Crear-ecosistema-estable-con-organismos-muy-simples)
 
